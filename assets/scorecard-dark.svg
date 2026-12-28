@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="307" viewBox="0 0 800 307" role="img" aria-labelledby="title desc">
+<title id="title">純多與兩個含息基準的分段比較</title><desc id="desc">各列依序為年化、夏普、索提諾、最大回撤、大盤 β。全期，純多 24.49%、1.384、1.873、−27.90%、0.626，0050 含息 26.01%、1.149、1.725、−33.96%、1.048，加權含息 23.17%、1.118、1.603、−28.55%、1.000。前段，純多 25.43%、1.483、1.997、−27.90%、0.720，0050 含息 16.85%、0.901、1.309、−33.96%、1.077，加權含息 15.48%、0.920、1.283、−28.55%、1.000。後段，純多 21.20%、1.102、1.510、−20.98%、0.512，0050 含息 64.74%、1.792、2.827、−27.51%、1.011，加權含息 54.85%、1.639、2.433、−27.67%、1.000。</desc>
+<rect width="800" height="307" rx="8" fill="#0D1117"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang TC,Noto Sans TC,Microsoft JhengHei,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="5.00" y="22.00" font-size="13" fill="#A8B8CA" font-weight="600" text-anchor="start" letter-spacing="0">期間與交易日數</text>
+<text x="188.00" y="22.00" font-size="13" fill="#A8B8CA" font-weight="600" text-anchor="start" letter-spacing="0">帳戶</text>
+<text x="350.00" y="22.00" font-size="14" fill="#A8B8CA" font-weight="550" text-anchor="end" letter-spacing="0">年化報酬</text>
+<text x="442.00" y="22.00" font-size="14" fill="#A8B8CA" font-weight="550" text-anchor="end" letter-spacing="0">夏普</text>
+<text x="539.00" y="22.00" font-size="14" fill="#A8B8CA" font-weight="550" text-anchor="end" letter-spacing="0">索提諾</text>
+<text x="675.00" y="22.00" font-size="14" fill="#A8B8CA" font-weight="550" text-anchor="end" letter-spacing="0">最大回撤</text>
+<text x="786.00" y="22.00" font-size="14" fill="#A8B8CA" font-weight="550" text-anchor="end" letter-spacing="0">大盤 β</text>
+<rect x="0.00" y="32.00" width="800.00" height="91.00" fill="#131D29" rx="6" />
+<line x1="0.00" y1="32.00" x2="800.00" y2="32.00" stroke="#293544" stroke-width="1" />
+<text x="12.00" y="69.00" font-size="15" fill="#F1F5F9" font-weight="650" text-anchor="start" letter-spacing="0">全期   ·   1,846 日</text>
+<text x="12.00" y="94.00" font-size="14" fill="#A8B8CA" font-weight="500" text-anchor="start" letter-spacing="0">2019/05–2026/11</text>
+<text x="188.00" y="57.00" font-size="15" fill="#F1F5F9" font-weight="550" text-anchor="start" letter-spacing="0">純多</text>
+<text x="350.00" y="57.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">24.49%</text>
+<text x="442.00" y="57.00" font-size="16.5" fill="#6CB2FF" font-weight="740" text-anchor="end" letter-spacing="0">1.384</text>
+<text x="539.00" y="57.00" font-size="16.5" fill="#6CB2FF" font-weight="740" text-anchor="end" letter-spacing="0">1.873</text>
+<text x="675.00" y="57.00" font-size="16.5" fill="#6CB2FF" font-weight="740" text-anchor="end" letter-spacing="0">−27.90%</text>
+<text x="786.00" y="57.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">0.626</text>
+<text x="188.00" y="82.00" font-size="15" fill="#F1F5F9" font-weight="550" text-anchor="start" letter-spacing="0">0050 含息</text>
+<text x="350.00" y="82.00" font-size="16.5" fill="#6CB2FF" font-weight="740" text-anchor="end" letter-spacing="0">26.01%</text>
+<text x="442.00" y="82.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">1.149</text>
+<text x="539.00" y="82.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">1.725</text>
+<text x="675.00" y="82.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">−33.96%</text>
+<text x="786.00" y="82.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">1.048</text>
+<text x="188.00" y="107.00" font-size="15" fill="#F1F5F9" font-weight="550" text-anchor="start" letter-spacing="0">加權含息</text>
+<text x="350.00" y="107.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">23.17%</text>
+<text x="442.00" y="107.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">1.118</text>
+<text x="539.00" y="107.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">1.603</text>
+<text x="675.00" y="107.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">−28.55%</text>
+<text x="786.00" y="107.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">1.000</text>
+<line x1="0.00" y1="123.00" x2="800.00" y2="123.00" stroke="#293544" stroke-width="1" />
+<text x="12.00" y="160.00" font-size="15" fill="#F1F5F9" font-weight="650" text-anchor="start" letter-spacing="0">前段   ·   1,439 日</text>
+<text x="12.00" y="185.00" font-size="14" fill="#A8B8CA" font-weight="500" text-anchor="start" letter-spacing="0">2019/05–2025/03</text>
+<text x="188.00" y="148.00" font-size="15" fill="#F1F5F9" font-weight="550" text-anchor="start" letter-spacing="0">純多</text>
+<text x="350.00" y="148.00" font-size="16.5" fill="#6CB2FF" font-weight="740" text-anchor="end" letter-spacing="0">25.43%</text>
+<text x="442.00" y="148.00" font-size="16.5" fill="#6CB2FF" font-weight="740" text-anchor="end" letter-spacing="0">1.483</text>
+<text x="539.00" y="148.00" font-size="16.5" fill="#6CB2FF" font-weight="740" text-anchor="end" letter-spacing="0">1.997</text>
+<text x="675.00" y="148.00" font-size="16.5" fill="#6CB2FF" font-weight="740" text-anchor="end" letter-spacing="0">−27.90%</text>
+<text x="786.00" y="148.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">0.720</text>
+<text x="188.00" y="173.00" font-size="15" fill="#F1F5F9" font-weight="550" text-anchor="start" letter-spacing="0">0050 含息</text>
+<text x="350.00" y="173.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">16.85%</text>
+<text x="442.00" y="173.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">0.901</text>
+<text x="539.00" y="173.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">1.309</text>
+<text x="675.00" y="173.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">−33.96%</text>
+<text x="786.00" y="173.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">1.077</text>
+<text x="188.00" y="198.00" font-size="15" fill="#F1F5F9" font-weight="550" text-anchor="start" letter-spacing="0">加權含息</text>
+<text x="350.00" y="198.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">15.48%</text>
+<text x="442.00" y="198.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">0.920</text>
+<text x="539.00" y="198.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">1.283</text>
+<text x="675.00" y="198.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">−28.55%</text>
+<text x="786.00" y="198.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">1.000</text>
+<rect x="0.00" y="214.00" width="800.00" height="91.00" fill="#131D29" rx="6" />
+<line x1="0.00" y1="214.00" x2="800.00" y2="214.00" stroke="#293544" stroke-width="1" />
+<text x="12.00" y="251.00" font-size="15" fill="#F1F5F9" font-weight="650" text-anchor="start" letter-spacing="0">後段   ·   407 日</text>
+<text x="12.00" y="276.00" font-size="14" fill="#A8B8CA" font-weight="500" text-anchor="start" letter-spacing="0">2025/04–2026/11</text>
+<text x="188.00" y="239.00" font-size="15" fill="#F1F5F9" font-weight="550" text-anchor="start" letter-spacing="0">純多</text>
+<text x="350.00" y="239.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">21.20%</text>
+<text x="442.00" y="239.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">1.102</text>
+<text x="539.00" y="239.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">1.510</text>
+<text x="675.00" y="239.00" font-size="16.5" fill="#6CB2FF" font-weight="740" text-anchor="end" letter-spacing="0">−20.98%</text>
+<text x="786.00" y="239.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">0.512</text>
+<text x="188.00" y="264.00" font-size="15" fill="#F1F5F9" font-weight="550" text-anchor="start" letter-spacing="0">0050 含息</text>
+<text x="350.00" y="264.00" font-size="16.5" fill="#6CB2FF" font-weight="740" text-anchor="end" letter-spacing="0">64.74%</text>
+<text x="442.00" y="264.00" font-size="16.5" fill="#6CB2FF" font-weight="740" text-anchor="end" letter-spacing="0">1.792</text>
+<text x="539.00" y="264.00" font-size="16.5" fill="#6CB2FF" font-weight="740" text-anchor="end" letter-spacing="0">2.827</text>
+<text x="675.00" y="264.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">−27.51%</text>
+<text x="786.00" y="264.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">1.011</text>
+<text x="188.00" y="289.00" font-size="15" fill="#F1F5F9" font-weight="550" text-anchor="start" letter-spacing="0">加權含息</text>
+<text x="350.00" y="289.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">54.85%</text>
+<text x="442.00" y="289.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">1.639</text>
+<text x="539.00" y="289.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">2.433</text>
+<text x="675.00" y="289.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">−27.67%</text>
+<text x="786.00" y="289.00" font-size="16.5" fill="#F1F5F9" font-weight="430" text-anchor="end" letter-spacing="0">1.000</text>
+</g></svg>

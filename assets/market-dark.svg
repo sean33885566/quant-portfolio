@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="287" viewBox="0 0 800 287" role="img" aria-labelledby="title desc">
+<title id="title">市場環境預測</title><desc id="desc">對照近三年歷史分布。成交金額及個股分化的誤差降幅較大，市場廣度誤差增加。</desc>
+<rect width="800" height="287" rx="8" fill="#0D1117"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang TC,Noto Sans TC,Microsoft JhengHei,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="2.00" y="22.00" font-size="19" fill="#F1F5F9" font-weight="650" text-anchor="start" letter-spacing="0">相對近三年歷史分布的 CRPS 降幅</text>
+<line x1="145.00" y1="53.00" x2="145.00" y2="232.00" stroke="#293544" stroke-width="1" />
+<text x="145.00" y="254.00" font-size="12" fill="#A8B8CA" font-weight="500" text-anchor="middle" letter-spacing="0">−10%</text>
+<line x1="228.57" y1="53.00" x2="228.57" y2="232.00" stroke="#94A3B8" stroke-width="1.5" />
+<text x="228.57" y="254.00" font-size="12" fill="#A8B8CA" font-weight="500" text-anchor="middle" letter-spacing="0">0%</text>
+<line x1="395.71" y1="53.00" x2="395.71" y2="232.00" stroke="#293544" stroke-width="1" />
+<text x="395.71" y="254.00" font-size="12" fill="#A8B8CA" font-weight="500" text-anchor="middle" letter-spacing="0">20%</text>
+<line x1="562.86" y1="53.00" x2="562.86" y2="232.00" stroke="#293544" stroke-width="1" />
+<text x="562.86" y="254.00" font-size="12" fill="#A8B8CA" font-weight="500" text-anchor="middle" letter-spacing="0">40%</text>
+<line x1="730.00" y1="53.00" x2="730.00" y2="232.00" stroke="#293544" stroke-width="1" />
+<text x="730.00" y="254.00" font-size="12" fill="#A8B8CA" font-weight="500" text-anchor="middle" letter-spacing="0">60%</text>
+<text x="1.00" y="80.00" font-size="15" fill="#F1F5F9" font-weight="550" text-anchor="start" letter-spacing="0">相對成交金額</text>
+<line x1="228.57" y1="76.00" x2="670.12" y2="76.00" stroke="#6CB2FF" stroke-width="5" />
+<circle cx="670.12" cy="76.00" r="3.5" fill="#6CB2FF" stroke="#6CB2FF" stroke-width="1.8"/>
+<text x="680.12" y="81.00" font-size="15" fill="#6CB2FF" font-weight="650" text-anchor="start" letter-spacing="0">52.8%</text>
+<text x="1.00" y="124.00" font-size="15" fill="#F1F5F9" font-weight="550" text-anchor="start" letter-spacing="0">個股分化</text>
+<line x1="228.57" y1="120.00" x2="538.13" y2="120.00" stroke="#6CB2FF" stroke-width="5" />
+<circle cx="538.13" cy="120.00" r="3.5" fill="#6CB2FF" stroke="#6CB2FF" stroke-width="1.8"/>
+<text x="548.13" y="125.00" font-size="15" fill="#6CB2FF" font-weight="650" text-anchor="start" letter-spacing="0">37.0%</text>
+<text x="1.00" y="168.00" font-size="15" fill="#F1F5F9" font-weight="550" text-anchor="start" letter-spacing="0">大小型股報酬差</text>
+<line x1="228.57" y1="164.00" x2="231.35" y2="164.00" stroke="#6CB2FF" stroke-width="5" />
+<circle cx="231.35" cy="164.00" r="3.5" fill="#6CB2FF" stroke="#6CB2FF" stroke-width="1.8"/>
+<text x="241.35" y="169.00" font-size="15" fill="#6CB2FF" font-weight="650" text-anchor="start" letter-spacing="0">0.3%</text>
+<text x="1.00" y="212.00" font-size="15" fill="#F1F5F9" font-weight="550" text-anchor="start" letter-spacing="0">市場廣度</text>
+<line x1="228.57" y1="208.00" x2="210.79" y2="208.00" stroke="#FBB34F" stroke-width="5" />
+<path d="M205.7882236896345 208l5 -5 5 5 -5 5Z" stroke="#FBB34F" fill="#FBB34F" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="238.57" y="213.00" font-size="15" fill="#FBB34F" font-weight="650" text-anchor="start" letter-spacing="0">−2.1%  誤差增加</text>
+</g></svg>

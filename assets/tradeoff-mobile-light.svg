@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="307" viewBox="0 0 352 307" role="img" aria-labelledby="title desc">
+<title id="title">全期最大回撤與年化報酬</title><desc id="desc">股票目標為 50% 時，最大回撤較小，年化報酬也較低。兩個帳戶各自模擬成交。</desc>
+<rect width="352" height="307" rx="8" fill="#FFFFFF"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang TC,Noto Sans TC,Microsoft JhengHei,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="1.00" y="22.00" font-size="18" fill="#0F172A" font-weight="650" text-anchor="start" letter-spacing="0">股票比重、報酬與回撤</text>
+<text x="198.68" y="49.00" font-size="13" fill="#475569" font-weight="600" text-anchor="end" letter-spacing="0">最大回撤</text>
+<text x="216.68" y="49.00" font-size="13" fill="#0F52BA" font-weight="600" text-anchor="start" letter-spacing="0">年化報酬</text>
+<line x1="98.48" y1="65.00" x2="98.48" y2="239.00" stroke="#DBE3ED" stroke-width="1" />
+<text x="98.48" y="259.00" font-size="11.5" fill="#475569" font-weight="500" text-anchor="middle" letter-spacing="0">−30%</text>
+<line x1="153.08" y1="65.00" x2="153.08" y2="239.00" stroke="#DBE3ED" stroke-width="1" />
+<text x="153.08" y="259.00" font-size="11.5" fill="#475569" font-weight="500" text-anchor="middle" letter-spacing="0">−15%</text>
+<line x1="207.68" y1="65.00" x2="207.68" y2="239.00" stroke="#475569" stroke-width="1" />
+<text x="207.68" y="259.00" font-size="11.5" fill="#475569" font-weight="500" text-anchor="middle" letter-spacing="0">0%</text>
+<line x1="262.28" y1="65.00" x2="262.28" y2="239.00" stroke="#DBE3ED" stroke-width="1" />
+<text x="262.28" y="259.00" font-size="11.5" fill="#475569" font-weight="500" text-anchor="middle" letter-spacing="0">15%</text>
+<line x1="316.88" y1="65.00" x2="316.88" y2="239.00" stroke="#DBE3ED" stroke-width="1" />
+<text x="316.88" y="259.00" font-size="11.5" fill="#475569" font-weight="500" text-anchor="middle" letter-spacing="0">30%</text>
+<text x="1.00" y="92.00" font-size="12" fill="#0F172A" font-weight="600" text-anchor="start" letter-spacing="0">純多</text>
+<line x1="207.68" y1="87.00" x2="106.13" y2="87.00" stroke="#0F52BA" stroke-width="2.8" stroke-dasharray="4 3"/>
+<rect x="102.13" y="83.00" width="8.00" height="8.00" fill="#FFFFFF" rx="0" stroke="#0F52BA" stroke-width="1.8"/>
+<text x="106.13" y="78.00" font-size="11.6" fill="#0F52BA" font-weight="600" text-anchor="middle" letter-spacing="0">−27.9%</text>
+<line x1="207.68" y1="87.00" x2="296.82" y2="87.00" stroke="#0F52BA" stroke-width="2.8" />
+<circle cx="296.82" cy="87.00" r="4" fill="#0F52BA" stroke="#0F52BA" stroke-width="1.8"/>
+<text x="296.82" y="78.00" font-size="11.6" fill="#0F52BA" font-weight="600" text-anchor="middle" letter-spacing="0">24.5%</text>
+<text x="1.00" y="135.00" font-size="12" fill="#0F172A" font-weight="600" text-anchor="start" letter-spacing="0">股票 50%</text>
+<line x1="207.68" y1="130.00" x2="156.56" y2="130.00" stroke="#0F52BA" stroke-width="2.8" stroke-dasharray="4 3"/>
+<rect x="152.56" y="126.00" width="8.00" height="8.00" fill="#FFFFFF" rx="0" stroke="#0F52BA" stroke-width="1.8"/>
+<text x="156.56" y="121.00" font-size="11.6" fill="#0F52BA" font-weight="600" text-anchor="middle" letter-spacing="0">−14.0%</text>
+<line x1="207.68" y1="130.00" x2="250.46" y2="130.00" stroke="#0F52BA" stroke-width="2.8" />
+<circle cx="250.46" cy="130.00" r="4" fill="#0F52BA" stroke="#0F52BA" stroke-width="1.8"/>
+<text x="250.46" y="121.00" font-size="11.6" fill="#0F52BA" font-weight="600" text-anchor="middle" letter-spacing="0">11.8%</text>
+<text x="1.00" y="178.00" font-size="12" fill="#0F172A" font-weight="600" text-anchor="start" letter-spacing="0">0050 含息</text>
+<line x1="207.68" y1="173.00" x2="84.08" y2="173.00" stroke="#64748B" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="80.08" y="169.00" width="8.00" height="8.00" fill="#FFFFFF" rx="0" stroke="#64748B" stroke-width="1.8"/>
+<text x="84.08" y="164.00" font-size="11.6" fill="#475569" font-weight="600" text-anchor="middle" letter-spacing="0">−34.0%</text>
+<line x1="207.68" y1="173.00" x2="302.35" y2="173.00" stroke="#64748B" stroke-width="2" />
+<circle cx="302.35" cy="173.00" r="4" fill="#64748B" stroke="#64748B" stroke-width="1.8"/>
+<text x="302.35" y="164.00" font-size="11.6" fill="#475569" font-weight="600" text-anchor="middle" letter-spacing="0">26.0%</text>
+<text x="1.00" y="221.00" font-size="12" fill="#0F172A" font-weight="600" text-anchor="start" letter-spacing="0">加權含息</text>
+<line x1="207.68" y1="216.00" x2="103.75" y2="216.00" stroke="#64748B" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="99.75" y="212.00" width="8.00" height="8.00" fill="#FFFFFF" rx="0" stroke="#64748B" stroke-width="1.8"/>
+<text x="103.75" y="207.00" font-size="11.6" fill="#475569" font-weight="600" text-anchor="middle" letter-spacing="0">−28.6%</text>
+<line x1="207.68" y1="216.00" x2="292.02" y2="216.00" stroke="#64748B" stroke-width="2" />
+<circle cx="292.02" cy="216.00" r="4" fill="#64748B" stroke="#64748B" stroke-width="1.8"/>
+<text x="292.02" y="207.00" font-size="11.6" fill="#475569" font-weight="600" text-anchor="middle" letter-spacing="0">23.2%</text>
+<text x="1.00" y="289.00" font-size="11.8" fill="#475569" font-weight="450" text-anchor="start" letter-spacing="0">66 日排名 · 1,000 萬元 · 加權含息未扣成本</text>
+</g></svg>
