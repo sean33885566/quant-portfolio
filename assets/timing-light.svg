@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="183" viewBox="0 0 800 183" role="img" aria-labelledby="title desc">
+<title id="title">逐月驗證與標籤到期</title><desc id="desc">每月向前移動窗口。斜線區表示因標籤尚未到期而排除的樣本。</desc>
+<rect width="800" height="183" rx="8" fill="#FFFFFF"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang TC,Noto Sans TC,Microsoft JhengHei,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="1.00" y="21.00" font-size="18" fill="#0F172A" font-weight="650" text-anchor="start" letter-spacing="0">逐月向前驗證</text>
+<text x="799.00" y="21.00" font-size="12" fill="#475569" font-weight="450" text-anchor="end" letter-spacing="0">示意圖，非等比例</text>
+<defs><pattern id="cut" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6 L6 0" stroke="#475569" stroke-width="1.5"/></pattern></defs>
+<text x="1.00" y="69.00" font-size="14" fill="#475569" font-weight="450" text-anchor="start" letter-spacing="0">本月</text>
+<rect x="78.00" y="47.00" width="248.25" height="33.00" fill="#0F52BA" rx="2" />
+<text x="202.12" y="69.00" font-size="14" fill="#FFFFFF" font-weight="650" text-anchor="middle" letter-spacing="0">訓練</text>
+<rect x="329.25" y="47.00" width="50.60" height="33.00" fill="url(#cut)" rx="2" />
+<rect x="382.85" y="47.00" width="164.50" height="33.00" fill="#E1EEFF" rx="2" />
+<text x="465.10" y="69.00" font-size="14" fill="#0F172A" font-weight="650" text-anchor="middle" letter-spacing="0">驗證</text>
+<rect x="550.35" y="47.00" width="50.60" height="33.00" fill="url(#cut)" rx="2" />
+<rect x="603.95" y="47.00" width="141.05" height="33.00" fill="#E1EEFF" rx="2" />
+<line x1="603.95" y1="79.00" x2="745.00" y2="79.00" stroke="#0F52BA" stroke-width="2.5" />
+<text x="674.48" y="69.00" font-size="14" fill="#0F172A" font-weight="650" text-anchor="middle" letter-spacing="0">預測</text>
+<text x="1.00" y="118.00" font-size="14" fill="#475569" font-weight="450" text-anchor="start" letter-spacing="0">次月</text>
+<rect x="119.00" y="96.00" width="248.25" height="33.00" fill="#0F52BA" rx="2" />
+<text x="243.12" y="118.00" font-size="14" fill="#FFFFFF" font-weight="650" text-anchor="middle" letter-spacing="0">訓練</text>
+<rect x="370.25" y="96.00" width="50.60" height="33.00" fill="url(#cut)" rx="2" />
+<rect x="423.85" y="96.00" width="164.50" height="33.00" fill="#E1EEFF" rx="2" />
+<text x="506.10" y="118.00" font-size="14" fill="#0F172A" font-weight="650" text-anchor="middle" letter-spacing="0">驗證</text>
+<rect x="591.35" y="96.00" width="50.60" height="33.00" fill="url(#cut)" rx="2" />
+<rect x="644.95" y="96.00" width="141.05" height="33.00" fill="#E1EEFF" rx="2" />
+<line x1="644.95" y1="128.00" x2="786.00" y2="128.00" stroke="#0F52BA" stroke-width="2.5" />
+<text x="715.48" y="118.00" font-size="14" fill="#0F172A" font-weight="650" text-anchor="middle" letter-spacing="0">預測</text>
+<rect x="1.00" y="155.00" width="21.00" height="14.00" fill="url(#cut)" rx="0" />
+<text x="31.00" y="167.00" font-size="14" fill="#475569" font-weight="450" text-anchor="start" letter-spacing="0">剔除跨期樣本，等報酬標籤到期才納入。</text>
+</g></svg>

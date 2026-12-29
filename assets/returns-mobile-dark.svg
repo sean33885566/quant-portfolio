@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="348" viewBox="0 0 352 348" role="img" aria-labelledby="title desc">
+<title id="title">千萬元純多與兩項基準的年度報酬</title><desc id="desc">2020 至 2023 各年純多高於 0050，2024 年起落後。2019 與 2026 為部分年度。</desc>
+<rect width="352" height="348" rx="8" fill="#0D1117"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang TC,Noto Sans TC,Microsoft JhengHei,sans-serif" style="font-variant-numeric:tabular-nums">
+<defs><pattern id="bm" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#5A6B80"/><path d="M0 6 L6 0" stroke="#0D1117" stroke-width="1.15"/></pattern></defs>
+<text x="1.00" y="22.00" font-size="18" fill="#F1F5F9" font-weight="650" text-anchor="start" letter-spacing="0">逐年報酬</text>
+<rect x="4.00" y="43.00" width="10.00" height="10.00" fill="#6CB2FF" rx="1" />
+<text x="20.00" y="53.00" font-size="12.5" fill="#F1F5F9" font-weight="500" text-anchor="start" letter-spacing="0">純多</text>
+<rect x="102.00" y="43.00" width="10.00" height="10.00" fill="url(#bm)" rx="1" stroke="#A8B8CA" stroke-width="0.8"/>
+<text x="118.00" y="53.00" font-size="12.5" fill="#F1F5F9" font-weight="500" text-anchor="start" letter-spacing="0">0050 含息</text>
+<path d="M200 48 l5 -5 5 5 -5 5Z" stroke="#F1F5F9" fill="#0D1117" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="216.00" y="53.00" font-size="12.5" fill="#F1F5F9" font-weight="500" text-anchor="start" letter-spacing="0">加權含息</text>
+<line x1="42.00" y1="75.00" x2="350.00" y2="75.00" stroke="#293544" stroke-width="1" />
+<text x="36.00" y="79.00" font-size="11.5" fill="#A8B8CA" font-weight="500" text-anchor="end" letter-spacing="0">60%</text>
+<line x1="42.00" y1="119.89" x2="350.00" y2="119.89" stroke="#293544" stroke-width="1" />
+<text x="36.00" y="123.89" font-size="11.5" fill="#A8B8CA" font-weight="500" text-anchor="end" letter-spacing="0">40%</text>
+<line x1="42.00" y1="164.78" x2="350.00" y2="164.78" stroke="#293544" stroke-width="1" />
+<text x="36.00" y="168.78" font-size="11.5" fill="#A8B8CA" font-weight="500" text-anchor="end" letter-spacing="0">20%</text>
+<line x1="42.00" y1="209.67" x2="350.00" y2="209.67" stroke="#A8B8CA" stroke-width="1.4" />
+<text x="36.00" y="213.67" font-size="11.5" fill="#A8B8CA" font-weight="500" text-anchor="end" letter-spacing="0">0%</text>
+<line x1="42.00" y1="254.56" x2="350.00" y2="254.56" stroke="#293544" stroke-width="1" />
+<text x="36.00" y="258.56" font-size="11.5" fill="#A8B8CA" font-weight="500" text-anchor="end" letter-spacing="0">−20%</text>
+<rect x="50.94" y="166.72" width="9.36" height="42.95" fill="#6CB2FF" rx="1.1" />
+<rect x="62.07" y="169.52" width="9.36" height="40.15" fill="url(#bm)" rx="1.1" stroke="#A8B8CA" stroke-width="0.8"/>
+<path d="M57.4875 177.48139252021232l3.7 -3.7 3.7 3.7 -3.7 3.7Z" stroke="#F1F5F9" fill="#0D1117" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="61.19" y="297.00" font-size="12" fill="#A8B8CA" font-weight="550" text-anchor="middle" letter-spacing="0">19*</text>
+<rect x="89.32" y="118.19" width="9.36" height="91.48" fill="#6CB2FF" rx="1.1" />
+<rect x="100.45" y="139.78" width="9.36" height="69.89" fill="url(#bm)" rx="1.1" stroke="#A8B8CA" stroke-width="0.8"/>
+<path d="M95.8625 148.79387469939422l3.7 -3.7 3.7 3.7 -3.7 3.7Z" stroke="#F1F5F9" fill="#0D1117" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="99.56" y="297.00" font-size="12" fill="#A8B8CA" font-weight="550" text-anchor="middle" letter-spacing="0">20</text>
+<rect x="127.69" y="111.84" width="9.36" height="97.83" fill="#6CB2FF" rx="1.1" />
+<rect x="138.82" y="160.46" width="9.36" height="49.21" fill="url(#bm)" rx="1.1" stroke="#A8B8CA" stroke-width="0.8"/>
+<path d="M134.2375 148.92507140618045l3.7 -3.7 3.7 3.7 -3.7 3.7Z" stroke="#F1F5F9" fill="#0D1117" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="137.94" y="297.00" font-size="12" fill="#A8B8CA" font-weight="550" text-anchor="middle" letter-spacing="0">21</text>
+<rect x="166.07" y="209.67" width="9.36" height="20.21" fill="#6CB2FF" rx="1.1" />
+<rect x="177.20" y="209.67" width="9.36" height="47.97" fill="url(#bm)" rx="1.1" stroke="#A8B8CA" stroke-width="0.8"/>
+<path d="M172.6125 251.58670183509884l3.7 -3.7 3.7 3.7 -3.7 3.7Z" stroke="#F1F5F9" fill="#0D1117" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="176.31" y="297.00" font-size="12" fill="#A8B8CA" font-weight="550" text-anchor="middle" letter-spacing="0">22</text>
+<rect x="204.44" y="107.95" width="9.36" height="101.71" fill="#6CB2FF" rx="1.1" />
+<rect x="215.57" y="147.91" width="9.36" height="61.76" fill="url(#bm)" rx="1.1" stroke="#A8B8CA" stroke-width="0.8"/>
+<path d="M210.9875 139.005401906698l3.7 -3.7 3.7 3.7 -3.7 3.7Z" stroke="#F1F5F9" fill="#0D1117" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="214.69" y="297.00" font-size="12" fill="#A8B8CA" font-weight="550" text-anchor="middle" letter-spacing="0">23</text>
+<rect x="242.82" y="146.14" width="9.36" height="63.53" fill="#6CB2FF" rx="1.1" />
+<rect x="253.95" y="100.49" width="9.36" height="109.18" fill="url(#bm)" rx="1.1" stroke="#A8B8CA" stroke-width="0.8"/>
+<path d="M249.3625 138.4436065362585l3.7 -3.7 3.7 3.7 -3.7 3.7Z" stroke="#F1F5F9" fill="#0D1117" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="253.06" y="297.00" font-size="12" fill="#A8B8CA" font-weight="550" text-anchor="middle" letter-spacing="0">24</text>
+<rect x="281.19" y="193.42" width="9.36" height="16.25" fill="#6CB2FF" rx="1.1" />
+<rect x="292.32" y="127.00" width="9.36" height="82.67" fill="url(#bm)" rx="1.1" stroke="#A8B8CA" stroke-width="0.8"/>
+<path d="M287.7375 143.51597467936287l3.7 -3.7 3.7 3.7 -3.7 3.7Z" stroke="#F1F5F9" fill="#0D1117" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="291.44" y="297.00" font-size="12" fill="#A8B8CA" font-weight="550" text-anchor="middle" letter-spacing="0">25</text>
+<rect x="319.57" y="164.18" width="9.36" height="45.48" fill="#6CB2FF" rx="1.1" />
+<rect x="330.70" y="96.77" width="9.36" height="112.90" fill="url(#bm)" rx="1.1" stroke="#A8B8CA" stroke-width="0.8"/>
+<path d="M326.1125 110.27281769845159l3.7 -3.7 3.7 3.7 -3.7 3.7Z" stroke="#F1F5F9" fill="#0D1117" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="329.81" y="297.00" font-size="12" fill="#A8B8CA" font-weight="550" text-anchor="middle" letter-spacing="0">26*</text>
+<text x="1.00" y="330.00" font-size="12" fill="#A8B8CA" font-weight="450" text-anchor="start" letter-spacing="0">* 2019 自 5 月起，2026 至 11 月止，均未年化。</text>
+</g></svg>
