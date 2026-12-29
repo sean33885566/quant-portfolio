@@ -55,7 +55,7 @@
 |同名特徵定義|100|公式不同 28 欄，缺值規則不同 88 欄，其中 16 欄重疊。|
 |依定義重新計算|100|上述 100 欄通過數值與缺值位置核對，僅供歷史分析。|
 
-[查看合成資料的時序切分與標籤到期測試 ↗](https://github.com/sean33885566/quant-ml-research/blob/review/synthetic-model-monitoring/tests/test_validation.py)
+[查看合成資料的時序切分與標籤到期測試 ↗](https://github.com/sean33885566/quant-ml-research/blob/main/tests/test_validation.py)
 
 > [!NOTE]
 > 兩輪檢查分開統計。後一輪的 100 欄通過，無法推論首輪 19 欄差異已消除，或所有特徵在預測當下均可取得。

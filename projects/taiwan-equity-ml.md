@@ -264,7 +264,7 @@
 > [!NOTE]
 > 上述排名為逐月保留預測期的歷史評估。研究者曾依同段歷史比較設計，無法據此推論整體研究在全新資料上的表現。
 
-[下一篇　排名如何轉為費後報酬 →](portfolio-construction.md) · [查看 Python 合成資料範例 ↗](https://github.com/sean33885566/quant-ml-research/tree/review/synthetic-model-monitoring)
+[下一篇　排名如何轉為費後報酬 →](portfolio-construction.md) · [查看 Python 合成資料範例 ↗](https://github.com/sean33885566/quant-ml-research/tree/main)
 
 ---
 

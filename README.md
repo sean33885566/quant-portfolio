@@ -4,7 +4,7 @@
 
 **個人研究**　以 Python 與 LightGBM 建立台股選股排名，將成交量、交易成本與交割限制納入投組模擬，逐日核對帳戶淨值。
 
-[合成資料與測試 ↗](https://github.com/sean33885566/quant-ml-research/tree/review/synthetic-model-monitoring) · [金融資料異常查核](projects/financial-data-quality.md)
+[合成資料與測試 ↗](https://github.com/sean33885566/quant-ml-research/tree/main) · [金融資料異常查核](projects/financial-data-quality.md)
 
 <picture>
   <source media="(max-width: 740px) and (prefers-color-scheme: light)" srcset="assets/overview-mobile-light.svg">
@@ -70,9 +70,9 @@
 
 ## 研究工程與自動化測試
 
-[合成資料程式範例 ↗](https://github.com/sean33885566/quant-ml-research/tree/review/synthetic-model-monitoring)　以 Ridge 示範投組權重與成本，以 LightGBM 展示逐月訓練和排名追蹤。預測當天檢查資料時點，等報酬到期後再評估排名。範例與台股研究使用不同資料。
+[合成資料程式範例 ↗](https://github.com/sean33885566/quant-ml-research/tree/main)　以 Ridge 示範投組權重與成本，以 LightGBM 展示逐月訓練和排名追蹤。預測當天檢查資料時點，等報酬到期後再評估排名。範例與台股研究使用不同資料。
 
-[預測時點測試 ↗](https://github.com/sean33885566/quant-ml-research/blob/review/synthetic-model-monitoring/tests/test_prediction_availability.py) · [模型追蹤測試 ↗](https://github.com/sean33885566/quant-ml-research/blob/review/synthetic-model-monitoring/tests/test_model_monitor.py) · [部位與成本測試 ↗](https://github.com/sean33885566/quant-ml-research/blob/review/synthetic-model-monitoring/tests/test_portfolio.py)
+[預測時點測試 ↗](https://github.com/sean33885566/quant-ml-research/blob/main/tests/test_prediction_availability.py) · [模型追蹤測試 ↗](https://github.com/sean33885566/quant-ml-research/blob/main/tests/test_model_monitor.py) · [部位與成本測試 ↗](https://github.com/sean33885566/quant-ml-research/blob/main/tests/test_portfolio.py)
 
 > [!NOTE]
 > 開發與驗算使用 AI 工具輔助。研究採歷史模擬，未實盤部署。部分財報含事後修訂，部分交易限制使用盤後資訊。策略與基準均未扣股利所得稅及二代健保補充保費。
