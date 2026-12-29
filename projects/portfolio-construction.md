@@ -1,4 +1,4 @@
-[首頁](../README.md) · [選股](taiwan-equity-ml.md) · **投組** · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · [資料](financial-data-quality.md)
+[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [診斷](model-diagnostics.md) · **投組** · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · [資料](financial-data-quality.md)
 
 # 台股選股排名與費後投組
 
@@ -127,6 +127,8 @@
 0050 採買進持有，加權含息採指數報酬，均以月份比較。分段以 2025 年 4 月為界。
 
 </details>
+
+[查看市場曝險與報酬差距拆解](model-diagnostics.md#市場曝險與報酬差距拆解)
 
 ## 市場環境與回撤
 
@@ -422,6 +424,6 @@
 
 ---
 
-[首頁](../README.md) · [選股](taiwan-equity-ml.md) · **投組** · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · [資料](financial-data-quality.md)
+[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [診斷](model-diagnostics.md) · **投組** · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · [資料](financial-data-quality.md)
 
 [財經資料來源：FinLab](https://finlab.finance/)

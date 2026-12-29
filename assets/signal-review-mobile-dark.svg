@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="574" viewBox="0 0 380 574" role="img" aria-labelledby="t d"><title id="t">66 日模型的樹數、排名與因子表現</title><desc id="d">上圖為早停樹數，中圖為已到期預測的日均 RankIC，下圖為各訊號月與訓練期的因子表現相似度。</desc><rect width="380" height="574" rx="8" fill="#0D1117"/><g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang TC,Noto Sans TC,Microsoft JhengHei,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="5.000" y="23" text-anchor="start" fill="#F1F5F9" font-size="17" font-weight="700">66 日模型的樹數、排名與因子表現</text>
+<text x="5.000" y="46" text-anchor="start" fill="#A8B8CA" font-size="12" font-weight="450">各圖按月排列，虛線為 2025 年 4 月。</text>
+<text x="4.000" y="70" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="670">早停樹數</text>
+<text x="374.000" y="70" text-anchor="end" fill="#A8B8CA" font-size="12" font-weight="450">當月使用的模型</text>
+<line x1="40.000" y1="183.000" x2="361.000" y2="183.000" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="187.0" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">0</text>
+<line x1="40.000" y1="152.697" x2="361.000" y2="152.697" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="156.6969696969697" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">100</text>
+<line x1="40.000" y1="122.394" x2="361.000" y2="122.394" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="126.39393939393939" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">200</text>
+<line x1="40.000" y1="92.091" x2="361.000" y2="92.091" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="96.0909090909091" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">300</text>
+<line x1="200.500" y1="83.000" x2="200.500" y2="183.000" stroke="#A8B8CA" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="40.0000,149.0606 50.7000,133.0000 61.4000,160.5758 72.1000,146.3333 82.8000,148.7576 93.5000,134.2121 104.2000,131.1818 114.9000,123.6061 125.6000,149.0606 136.3000,141.4848 147.0000,140.8788 157.7000,138.4545 168.4000,145.7273 179.1000,131.4848 189.8000,89.9697 200.5000,88.4545 211.2000,121.4848 221.9000,153.3030 232.6000,133.9091 243.3000,131.7879 254.0000,133.0000 264.7000,139.6667 275.4000,164.2121 286.1000,165.7273 296.8000,170.2727 307.5000,169.9697 318.2000,180.2727 328.9000,180.8788 339.6000,179.9697 350.3000,180.8788 361.0000,178.7576" fill="none" stroke="#6CB2FF" stroke-width="2.35" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="361.000" cy="178.758" r="3.7" fill="#6CB2FF" stroke="#0D1117" stroke-width="1"/>
+<text x="40.000" y="202" text-anchor="middle" fill="#A8B8CA" font-size="11.5" font-weight="450">2024/01</text>
+<text x="200.500" y="202" text-anchor="middle" fill="#A8B8CA" font-size="11.5" font-weight="450">2025/04</text>
+<text x="361.000" y="202" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">2026/07</text>
+<text x="4.000" y="236" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="670">日均 RankIC</text>
+<text x="374.000" y="236" text-anchor="end" fill="#A8B8CA" font-size="12" font-weight="450">近 63 個已到期預測日</text>
+<line x1="40.000" y1="349.000" x2="361.000" y2="349.000" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="353.0" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">0</text>
+<line x1="40.000" y1="307.333" x2="361.000" y2="307.333" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="311.3333333333333" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">0.1</text>
+<line x1="40.000" y1="265.667" x2="361.000" y2="265.667" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="269.6666666666667" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">0.2</text>
+<line x1="200.500" y1="249.000" x2="200.500" y2="349.000" stroke="#A8B8CA" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="40.0000,302.9735 50.7000,317.1832 61.4000,315.3497 72.1000,304.3349 82.8000,273.1089 93.5000,265.4827 104.2000,269.8327 114.9000,282.1409 125.6000,279.0214 136.3000,268.5779 147.0000,271.2703 157.7000,283.2139 168.4000,291.6627 179.1000,291.6832 189.8000,288.9572 200.5000,266.5588 211.2000,261.5990 221.9000,263.4787 232.6000,289.5699 243.3000,312.6192 254.0000,322.7381 264.7000,323.5660 275.4000,305.4280 286.1000,282.7540 296.8000,282.9343 307.5000,291.8818 318.2000,325.6648 328.9000,343.9232 339.6000,347.4917 350.3000,338.6963 361.0000,327.4710" fill="none" stroke="#6CB2FF" stroke-width="2.35" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="361.000" cy="327.471" r="3.7" fill="#6CB2FF" stroke="#0D1117" stroke-width="1"/>
+<text x="40.000" y="368" text-anchor="middle" fill="#A8B8CA" font-size="11.5" font-weight="450">2024/01</text>
+<text x="200.500" y="368" text-anchor="middle" fill="#A8B8CA" font-size="11.5" font-weight="450">2025/04</text>
+<text x="361.000" y="368" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">2026/07</text>
+<text x="4.000" y="402" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="670">因子相似度</text>
+<text x="374.000" y="402" text-anchor="end" fill="#A8B8CA" font-size="12" font-weight="450">依訊號月排列，報酬到期後計算</text>
+<line x1="40.000" y1="515.000" x2="361.000" y2="515.000" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="519.0" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">−0.5</text>
+<line x1="40.000" y1="477.963" x2="361.000" y2="477.963" stroke="#94A3B8" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="481.96296296296293" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">0</text>
+<line x1="40.000" y1="440.926" x2="361.000" y2="440.926" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="444.9259259259259" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">0.5</text>
+<line x1="200.500" y1="415.000" x2="200.500" y2="515.000" stroke="#A8B8CA" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="40.0000,426.4685 50.7000,422.5287 61.4000,423.8863 72.1000,434.0009 82.8000,433.3998 93.5000,426.6564 104.2000,432.7375 114.9000,447.7170 125.6000,450.5281 136.3000,435.0021 147.0000,441.6991 157.7000,425.3596 168.4000,426.4729 179.1000,430.6446 189.8000,459.5703 200.5000,511.4877 211.2000,505.4577 221.9000,495.4757 232.6000,477.5052 243.3000,429.2287 254.0000,426.0096 264.7000,466.1836 275.4000,480.8793 286.1000,480.2078 296.8000,492.1386 307.5000,503.2283 318.2000,496.0151 328.9000,441.9240 339.6000,424.5923 350.3000,421.8862 361.0000,448.3575" fill="none" stroke="#6CB2FF" stroke-width="2.35" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="361.000" cy="448.358" r="3.7" fill="#6CB2FF" stroke="#0D1117" stroke-width="1"/>
+<text x="40.000" y="534" text-anchor="middle" fill="#A8B8CA" font-size="11.5" font-weight="450">2024/01</text>
+<text x="200.500" y="534" text-anchor="middle" fill="#A8B8CA" font-size="11.5" font-weight="450">2025/04</text>
+<text x="361.000" y="534" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">2026/07</text>
+</g></svg>

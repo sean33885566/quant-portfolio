@@ -1,4 +1,4 @@
-[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · **資料**
+[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [診斷](model-diagnostics.md) · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · **資料**
 
 # 金融資料品質與 FinLab 回報紀錄
 
@@ -64,6 +64,6 @@
 
 ---
 
-[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · **資料**
+[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [診斷](model-diagnostics.md) · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · **資料**
 
 [財經資料來源：FinLab](https://finlab.finance/)

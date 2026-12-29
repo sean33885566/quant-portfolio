@@ -1,0 +1,338 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="525" viewBox="0 0 800 525" role="img" aria-labelledby="t d"><title id="t">十四類因子與報酬的關係</title><desc id="d">各欄採觀察當時近 126 個已到期預測日。正值表示近期與早期的相關方向相同，負值表示方向相反。</desc><rect width="800" height="525" rx="8" fill="#0D1117"/><g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang TC,Noto Sans TC,Microsoft JhengHei,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="5.000" y="23" text-anchor="start" fill="#F1F5F9" font-size="19" font-weight="700">十四類因子與報酬的關係</text>
+<text x="5.000" y="46" text-anchor="start" fill="#A8B8CA" font-size="14" font-weight="450">依早期相關方向調整，數值為平均 IC × 100。</text>
+<text x="202.227" y="75" text-anchor="middle" fill="#A8B8CA" font-size="13" font-weight="600">24/03</text>
+<text x="258.682" y="75" text-anchor="middle" fill="#A8B8CA" font-size="13" font-weight="600">24/06</text>
+<text x="315.136" y="75" text-anchor="middle" fill="#A8B8CA" font-size="13" font-weight="600">24/09</text>
+<text x="371.591" y="75" text-anchor="middle" fill="#A8B8CA" font-size="13" font-weight="600">24/12</text>
+<text x="428.045" y="75" text-anchor="middle" fill="#A8B8CA" font-size="13" font-weight="600">25/03</text>
+<text x="484.500" y="75" text-anchor="middle" fill="#A8B8CA" font-size="13" font-weight="600">25/06</text>
+<text x="540.955" y="75" text-anchor="middle" fill="#A8B8CA" font-size="13" font-weight="600">25/09</text>
+<text x="597.409" y="75" text-anchor="middle" fill="#A8B8CA" font-size="13" font-weight="600">25/12</text>
+<text x="653.864" y="75" text-anchor="middle" fill="#A8B8CA" font-size="13" font-weight="600">26/03</text>
+<text x="710.318" y="75" text-anchor="middle" fill="#A8B8CA" font-size="13" font-weight="600">26/05</text>
+<text x="766.773" y="75" text-anchor="middle" fill="#A8B8CA" font-size="13" font-weight="600">26/07</text>
+<text x="4.000" y="101" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="450">中長期動能</text>
+<rect x="174.00" y="84.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.169"/>
+<text x="201.227" y="101" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.6</text>
+<rect x="230.45" y="84.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.256"/>
+<text x="257.682" y="101" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">7.6</text>
+<rect x="286.91" y="84.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.256"/>
+<text x="314.136" y="101" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">7.9</text>
+<rect x="343.36" y="84.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.097"/>
+<text x="370.591" y="101" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.7</text>
+<rect x="399.82" y="84.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.082"/>
+<text x="427.045" y="101" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−1.3</text>
+<rect x="456.27" y="84.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.087"/>
+<text x="483.500" y="101" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.4</text>
+<rect x="512.73" y="84.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.070"/>
+<text x="539.955" y="101" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.9</text>
+<rect x="569.18" y="84.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.068"/>
+<text x="596.409" y="101" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.9</text>
+<rect x="625.64" y="84.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.204"/>
+<text x="652.864" y="101" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">4.6</text>
+<rect x="682.09" y="84.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.256"/>
+<text x="709.318" y="101" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">7.6</text>
+<rect x="738.55" y="84.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.256"/>
+<text x="765.773" y="101" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">9.3</text>
+<text x="4.000" y="129" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="450">估值與成長</text>
+<rect x="174.00" y="112.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.061"/>
+<text x="201.227" y="129" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.7</text>
+<rect x="230.45" y="112.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.112"/>
+<text x="257.682" y="129" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.1</text>
+<rect x="286.91" y="112.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.134"/>
+<text x="314.136" y="129" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.7</text>
+<rect x="343.36" y="112.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.085"/>
+<text x="370.591" y="129" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.3</text>
+<rect x="399.82" y="112.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.075"/>
+<text x="427.045" y="129" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.1</text>
+<rect x="456.27" y="112.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.105"/>
+<text x="483.500" y="129" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.9</text>
+<rect x="512.73" y="112.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.103"/>
+<text x="539.955" y="129" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.8</text>
+<rect x="569.18" y="112.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.091"/>
+<text x="596.409" y="129" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.5</text>
+<rect x="625.64" y="112.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.078"/>
+<text x="652.864" y="129" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.1</text>
+<rect x="682.09" y="112.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.073"/>
+<text x="709.318" y="129" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.0</text>
+<rect x="738.55" y="112.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.080"/>
+<text x="765.773" y="129" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.2</text>
+<text x="4.000" y="157" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="450">特徵交互作用</text>
+<rect x="174.00" y="140.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.147"/>
+<text x="201.227" y="157" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.0</text>
+<rect x="230.45" y="140.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.150"/>
+<text x="257.682" y="157" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.1</text>
+<rect x="286.91" y="140.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.168"/>
+<text x="314.136" y="157" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.6</text>
+<rect x="343.36" y="140.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.139"/>
+<text x="370.591" y="157" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.8</text>
+<rect x="399.82" y="140.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.200"/>
+<text x="427.045" y="157" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">4.5</text>
+<rect x="456.27" y="140.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.256"/>
+<text x="483.500" y="157" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">6.7</text>
+<rect x="512.73" y="140.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.156"/>
+<text x="539.955" y="157" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.3</text>
+<rect x="569.18" y="140.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.061"/>
+<text x="596.409" y="157" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.7</text>
+<rect x="625.64" y="140.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.060"/>
+<text x="652.864" y="157" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.6</text>
+<rect x="682.09" y="140.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.053"/>
+<text x="709.318" y="157" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−0.5</text>
+<rect x="738.55" y="140.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.109"/>
+<text x="765.773" y="157" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−2.0</text>
+<text x="4.000" y="185" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="450">法人與資券</text>
+<rect x="174.00" y="168.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.079"/>
+<text x="201.227" y="185" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.2</text>
+<rect x="230.45" y="168.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.074"/>
+<text x="257.682" y="185" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.0</text>
+<rect x="286.91" y="168.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.084"/>
+<text x="314.136" y="185" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.3</text>
+<rect x="343.36" y="168.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.087"/>
+<text x="370.591" y="185" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.4</text>
+<rect x="399.82" y="168.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.105"/>
+<text x="427.045" y="185" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.9</text>
+<rect x="456.27" y="168.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.118"/>
+<text x="483.500" y="185" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.2</text>
+<rect x="512.73" y="168.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.067"/>
+<text x="539.955" y="185" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.8</text>
+<rect x="569.18" y="168.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.044"/>
+<text x="596.409" y="185" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−0.2</text>
+<rect x="625.64" y="168.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.048"/>
+<text x="652.864" y="185" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−0.3</text>
+<rect x="682.09" y="168.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.053"/>
+<text x="709.318" y="185" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−0.5</text>
+<rect x="738.55" y="168.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.074"/>
+<text x="765.773" y="185" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−1.0</text>
+<text x="4.000" y="213" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="450">波動與下行風險</text>
+<rect x="174.00" y="196.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.178"/>
+<text x="201.227" y="213" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.9</text>
+<rect x="230.45" y="196.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.218"/>
+<text x="257.682" y="213" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">5.0</text>
+<rect x="286.91" y="196.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.256"/>
+<text x="314.136" y="213" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">7.3</text>
+<rect x="343.36" y="196.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.231"/>
+<text x="370.591" y="213" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">5.3</text>
+<rect x="399.82" y="196.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.256"/>
+<text x="427.045" y="213" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">7.8</text>
+<rect x="456.27" y="196.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.256"/>
+<text x="483.500" y="213" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">13.2</text>
+<rect x="512.73" y="196.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.228"/>
+<text x="539.955" y="213" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">5.2</text>
+<rect x="569.18" y="196.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.091"/>
+<text x="596.409" y="213" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−1.5</text>
+<rect x="625.64" y="196.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.037"/>
+<text x="652.864" y="213" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.0</text>
+<rect x="682.09" y="196.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.078"/>
+<text x="709.318" y="213" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−1.1</text>
+<rect x="738.55" y="196.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.226"/>
+<text x="765.773" y="213" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−5.2</text>
+<text x="4.000" y="241" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="450">流動性</text>
+<rect x="174.00" y="224.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.077"/>
+<text x="201.227" y="241" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.1</text>
+<rect x="230.45" y="224.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.050"/>
+<text x="257.682" y="241" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.4</text>
+<rect x="286.91" y="224.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.064"/>
+<text x="314.136" y="241" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.8</text>
+<rect x="343.36" y="224.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.104"/>
+<text x="370.591" y="241" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.8</text>
+<rect x="399.82" y="224.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.150"/>
+<text x="427.045" y="241" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.1</text>
+<rect x="456.27" y="224.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.145"/>
+<text x="483.500" y="241" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.0</text>
+<rect x="512.73" y="224.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.072"/>
+<text x="539.955" y="241" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.0</text>
+<rect x="569.18" y="224.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.053"/>
+<text x="596.409" y="241" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−0.5</text>
+<rect x="625.64" y="224.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.077"/>
+<text x="652.864" y="241" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−1.1</text>
+<rect x="682.09" y="224.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.108"/>
+<text x="709.318" y="241" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−2.0</text>
+<rect x="738.55" y="224.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.152"/>
+<text x="765.773" y="241" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−3.2</text>
+<text x="4.000" y="269" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="450">獲利與財務</text>
+<rect x="174.00" y="252.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.143"/>
+<text x="201.227" y="269" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.9</text>
+<rect x="230.45" y="252.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.186"/>
+<text x="257.682" y="269" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">4.1</text>
+<rect x="286.91" y="252.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.127"/>
+<text x="314.136" y="269" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.5</text>
+<rect x="343.36" y="252.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.091"/>
+<text x="370.591" y="269" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.5</text>
+<rect x="399.82" y="252.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.158"/>
+<text x="427.045" y="269" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.3</text>
+<rect x="456.27" y="252.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.228"/>
+<text x="483.500" y="269" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">5.2</text>
+<rect x="512.73" y="252.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.170"/>
+<text x="539.955" y="269" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.7</text>
+<rect x="569.18" y="252.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.074"/>
+<text x="596.409" y="269" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.0</text>
+<rect x="625.64" y="252.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.038"/>
+<text x="652.864" y="269" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.0</text>
+<rect x="682.09" y="252.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.069"/>
+<text x="709.318" y="269" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.9</text>
+<rect x="738.55" y="252.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.099"/>
+<text x="765.773" y="269" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.7</text>
+<text x="4.000" y="297" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="450">產業與規模</text>
+<rect x="174.00" y="280.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.073"/>
+<text x="201.227" y="297" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.0</text>
+<rect x="230.45" y="280.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.114"/>
+<text x="257.682" y="297" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.1</text>
+<rect x="286.91" y="280.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.103"/>
+<text x="314.136" y="297" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.8</text>
+<rect x="343.36" y="280.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.044"/>
+<text x="370.591" y="297" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.2</text>
+<rect x="399.82" y="280.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.042"/>
+<text x="427.045" y="297" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.2</text>
+<rect x="456.27" y="280.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.097"/>
+<text x="483.500" y="297" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.7</text>
+<rect x="512.73" y="280.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.103"/>
+<text x="539.955" y="297" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.8</text>
+<rect x="569.18" y="280.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.106"/>
+<text x="596.409" y="297" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.9</text>
+<rect x="625.64" y="280.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.124"/>
+<text x="652.864" y="297" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.4</text>
+<rect x="682.09" y="280.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.132"/>
+<text x="709.318" y="297" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.6</text>
+<rect x="738.55" y="280.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.136"/>
+<text x="765.773" y="297" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.7</text>
+<text x="4.000" y="325" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="450">短期反轉</text>
+<rect x="174.00" y="308.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.128"/>
+<text x="201.227" y="325" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.5</text>
+<rect x="230.45" y="308.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.171"/>
+<text x="257.682" y="325" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.7</text>
+<rect x="286.91" y="308.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.244"/>
+<text x="314.136" y="325" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">5.7</text>
+<rect x="343.36" y="308.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.151"/>
+<text x="370.591" y="325" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.1</text>
+<rect x="399.82" y="308.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.177"/>
+<text x="427.045" y="325" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.8</text>
+<rect x="456.27" y="308.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.256"/>
+<text x="483.500" y="325" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">6.7</text>
+<rect x="512.73" y="308.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.113"/>
+<text x="539.955" y="325" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.1</text>
+<rect x="569.18" y="308.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.054"/>
+<text x="596.409" y="325" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−0.5</text>
+<rect x="625.64" y="308.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.080"/>
+<text x="652.864" y="325" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.2</text>
+<rect x="682.09" y="308.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.043"/>
+<text x="709.318" y="325" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−0.2</text>
+<rect x="738.55" y="308.00" width="53.45" height="25.00" rx="3" fill="#FBB34F" fill-opacity="0.139"/>
+<text x="765.773" y="325" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">−2.8</text>
+<text x="4.000" y="353" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="450">財報時點</text>
+<rect x="174.00" y="336.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.126"/>
+<text x="201.227" y="353" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.5</text>
+<rect x="230.45" y="336.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.096"/>
+<text x="257.682" y="353" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.6</text>
+<rect x="286.91" y="336.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.086"/>
+<text x="314.136" y="353" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.4</text>
+<rect x="343.36" y="336.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.102"/>
+<text x="370.591" y="353" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.8</text>
+<rect x="399.82" y="336.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.146"/>
+<text x="427.045" y="353" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.0</text>
+<rect x="456.27" y="336.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.150"/>
+<text x="483.500" y="353" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.1</text>
+<rect x="512.73" y="336.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.149"/>
+<text x="539.955" y="353" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.1</text>
+<rect x="569.18" y="336.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.138"/>
+<text x="596.409" y="353" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.8</text>
+<rect x="625.64" y="336.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.094"/>
+<text x="652.864" y="353" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.6</text>
+<rect x="682.09" y="336.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.106"/>
+<text x="709.318" y="353" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.9</text>
+<rect x="738.55" y="336.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.138"/>
+<text x="765.773" y="353" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.8</text>
+<text x="4.000" y="381" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="450">集保中額</text>
+<rect x="174.00" y="364.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.116"/>
+<text x="201.227" y="381" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.2</text>
+<rect x="230.45" y="364.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.172"/>
+<text x="257.682" y="381" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.7</text>
+<rect x="286.91" y="364.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.164"/>
+<text x="314.136" y="381" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.5</text>
+<rect x="343.36" y="364.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.094"/>
+<text x="370.591" y="381" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.6</text>
+<rect x="399.82" y="364.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.083"/>
+<text x="427.045" y="381" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.3</text>
+<rect x="456.27" y="364.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.123"/>
+<text x="483.500" y="381" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.4</text>
+<rect x="512.73" y="364.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.102"/>
+<text x="539.955" y="381" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.8</text>
+<rect x="569.18" y="364.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.095"/>
+<text x="596.409" y="381" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.6</text>
+<rect x="625.64" y="364.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.134"/>
+<text x="652.864" y="381" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.7</text>
+<rect x="682.09" y="364.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.138"/>
+<text x="709.318" y="381" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.8</text>
+<rect x="738.55" y="364.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.124"/>
+<text x="765.773" y="381" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.4</text>
+<text x="4.000" y="409" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="450">集保大額</text>
+<rect x="174.00" y="392.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.081"/>
+<text x="201.227" y="409" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.2</text>
+<rect x="230.45" y="392.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.190"/>
+<text x="257.682" y="409" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">4.2</text>
+<rect x="286.91" y="392.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.215"/>
+<text x="314.136" y="409" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">4.9</text>
+<rect x="343.36" y="392.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.116"/>
+<text x="370.591" y="409" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.2</text>
+<rect x="399.82" y="392.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.111"/>
+<text x="427.045" y="409" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.1</text>
+<rect x="456.27" y="392.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.186"/>
+<text x="483.500" y="409" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">4.1</text>
+<rect x="512.73" y="392.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.123"/>
+<text x="539.955" y="409" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.4</text>
+<rect x="569.18" y="392.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.097"/>
+<text x="596.409" y="409" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.7</text>
+<rect x="625.64" y="392.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.140"/>
+<text x="652.864" y="409" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.8</text>
+<rect x="682.09" y="392.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.109"/>
+<text x="709.318" y="409" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.0</text>
+<rect x="738.55" y="392.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.060"/>
+<text x="765.773" y="409" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.7</text>
+<text x="4.000" y="437" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="450">集保小額</text>
+<rect x="174.00" y="420.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.192"/>
+<text x="201.227" y="437" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">4.3</text>
+<rect x="230.45" y="420.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.248"/>
+<text x="257.682" y="437" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">5.8</text>
+<rect x="286.91" y="420.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.245"/>
+<text x="314.136" y="437" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">5.7</text>
+<rect x="343.36" y="420.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.154"/>
+<text x="370.591" y="437" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.2</text>
+<rect x="399.82" y="420.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.122"/>
+<text x="427.045" y="437" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.3</text>
+<rect x="456.27" y="420.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.147"/>
+<text x="483.500" y="437" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.0</text>
+<rect x="512.73" y="420.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.070"/>
+<text x="539.955" y="437" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.9</text>
+<rect x="569.18" y="420.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.090"/>
+<text x="596.409" y="437" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.5</text>
+<rect x="625.64" y="420.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.196"/>
+<text x="652.864" y="437" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">4.4</text>
+<rect x="682.09" y="420.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.192"/>
+<text x="709.318" y="437" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">4.3</text>
+<rect x="738.55" y="420.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.149"/>
+<text x="765.773" y="437" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.1</text>
+<text x="4.000" y="465" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="450">持股集中與時點</text>
+<rect x="174.00" y="448.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.174"/>
+<text x="201.227" y="465" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.8</text>
+<rect x="230.45" y="448.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.206"/>
+<text x="257.682" y="465" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">4.6</text>
+<rect x="286.91" y="448.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.164"/>
+<text x="314.136" y="465" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">3.5</text>
+<rect x="343.36" y="448.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.092"/>
+<text x="370.591" y="465" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.5</text>
+<rect x="399.82" y="448.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.114"/>
+<text x="427.045" y="465" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.1</text>
+<rect x="456.27" y="448.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.139"/>
+<text x="483.500" y="465" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.8</text>
+<rect x="512.73" y="448.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.068"/>
+<text x="539.955" y="465" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.9</text>
+<rect x="569.18" y="448.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.070"/>
+<text x="596.409" y="465" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.9</text>
+<rect x="625.64" y="448.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.134"/>
+<text x="652.864" y="465" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">2.7</text>
+<rect x="682.09" y="448.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.090"/>
+<text x="709.318" y="465" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">1.5</text>
+<rect x="738.55" y="448.00" width="53.45" height="25.00" rx="3" fill="#6CB2FF" fill-opacity="0.067"/>
+<text x="765.773" y="465" text-anchor="middle" fill="#F1F5F9" font-size="13.6" font-weight="550">0.8</text>
+<text x="4.000" y="503" text-anchor="start" fill="#A8B8CA" font-size="14" font-weight="450">藍色為同向，棕色為反向。各欄為觀察月份。</text>
+</g></svg>

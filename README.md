@@ -1,6 +1,6 @@
 # 林宇軒｜台股量化研究與機器學習
 
-**首頁** · [選股](projects/taiwan-equity-ml.md) · [投組](projects/portfolio-construction.md) · [多空](projects/portfolio-hedging.md) · [本金](projects/portfolio-comparison.md) · [市場](projects/market-state-research.md) · [資料](projects/financial-data-quality.md)
+**首頁** · [選股](projects/taiwan-equity-ml.md) · [診斷](projects/model-diagnostics.md) · [投組](projects/portfolio-construction.md) · [多空](projects/portfolio-hedging.md) · [本金](projects/portfolio-comparison.md) · [市場](projects/market-state-research.md) · [資料](projects/financial-data-quality.md)
 
 **個人研究**　以 Python 與 LightGBM 建立台股選股排名，將成交量、交易成本與交割限制納入投組模擬，逐日核對帳戶淨值。
 
@@ -40,7 +40,7 @@
 
 以 LightGBM 預測 22、44、66、126 日報酬排名，四個天期各完成 90 次滾動驗證。2019/02–2026/05 的 1,770 個共同預測日中，日均 RankIC 為 **0.138–0.166**。2025 年 4 月後，四種天期的平均相關都下降。
 
-[查看排名走勢與模型追蹤方法 →](projects/taiwan-equity-ml.md)
+[四天期排名走勢](projects/taiwan-equity-ml.md#排名能力如何隨時間變化) · [選股模型追蹤與投組績效歸因](projects/model-diagnostics.md)
 
 ### [02　資金規模與投組風險](projects/portfolio-comparison.md)
 
@@ -79,6 +79,6 @@
 
 ---
 
-**首頁** · [選股](projects/taiwan-equity-ml.md) · [投組](projects/portfolio-construction.md) · [多空](projects/portfolio-hedging.md) · [本金](projects/portfolio-comparison.md) · [市場](projects/market-state-research.md) · [資料](projects/financial-data-quality.md)
+**首頁** · [選股](projects/taiwan-equity-ml.md) · [診斷](projects/model-diagnostics.md) · [投組](projects/portfolio-construction.md) · [多空](projects/portfolio-hedging.md) · [本金](projects/portfolio-comparison.md) · [市場](projects/market-state-research.md) · [資料](projects/financial-data-quality.md)
 
 [財經資料來源：FinLab](https://finlab.finance/)

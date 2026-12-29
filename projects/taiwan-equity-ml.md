@@ -1,4 +1,4 @@
-[首頁](../README.md) · **選股** · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · [資料](financial-data-quality.md)
+[首頁](../README.md) · **選股** · [診斷](model-diagnostics.md) · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · [資料](financial-data-quality.md)
 
 # 台股選股模型與報酬排名
 
@@ -104,6 +104,8 @@
 末期資料截至 2026/06/30，2026/08–11 四批建倉沿用同版。以 66 日排名為例，2025 年 4 月使用 312 棵樹，日均 RankIC 為 0.088。2026 年 4 月只用 7 棵，日均 RankIC 為 0.185。兩個月各有 20 個預測日，樹數多寡無法單獨判斷選股效果。
 
 </details>
+
+[查看報酬到期前的模型追蹤 →](model-diagnostics.md#報酬到期前的模型追蹤)
 
 ## 2025 年 4 月後，哪些關係改變了
 
@@ -264,10 +266,10 @@
 > [!NOTE]
 > 上述排名為逐月保留預測期的歷史評估。研究者曾依同段歷史比較設計，無法據此推論整體研究在全新資料上的表現。
 
-[下一篇　排名如何轉為費後報酬 →](portfolio-construction.md) · [查看 Python 合成資料範例 ↗](https://github.com/sean33885566/quant-ml-research/tree/main)
+[下一篇　選股模型追蹤與投組績效歸因 →](model-diagnostics.md) · [查看 Python 合成資料範例 ↗](https://github.com/sean33885566/quant-ml-research/tree/main)
 
 ---
 
-[首頁](../README.md) · **選股** · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · [資料](financial-data-quality.md)
+[首頁](../README.md) · **選股** · [診斷](model-diagnostics.md) · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · [資料](financial-data-quality.md)
 
 [財經資料來源：FinLab](https://finlab.finance/)

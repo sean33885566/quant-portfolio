@@ -1,4 +1,4 @@
-[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [投組](portfolio-construction.md) · **多空** · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · [資料](financial-data-quality.md)
+[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [診斷](model-diagnostics.md) · [投組](portfolio-construction.md) · **多空** · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · [資料](financial-data-quality.md)
 
 # 台股多空投組與借券成本
 
@@ -973,6 +973,6 @@
 
 ---
 
-[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [投組](portfolio-construction.md) · **多空** · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · [資料](financial-data-quality.md)
+[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [診斷](model-diagnostics.md) · [投組](portfolio-construction.md) · **多空** · [本金](portfolio-comparison.md) · [市場](market-state-research.md) · [資料](financial-data-quality.md)
 
 [財經資料來源：FinLab](https://finlab.finance/)

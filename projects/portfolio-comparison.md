@@ -1,4 +1,4 @@
-[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · **本金** · [市場](market-state-research.md) · [資料](financial-data-quality.md)
+[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [診斷](model-diagnostics.md) · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · **本金** · [市場](market-state-research.md) · [資料](financial-data-quality.md)
 
 # 本金如何影響建倉與績效
 
@@ -212,6 +212,6 @@
 
 ---
 
-[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · **本金** · [市場](market-state-research.md) · [資料](financial-data-quality.md)
+[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [診斷](model-diagnostics.md) · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · **本金** · [市場](market-state-research.md) · [資料](financial-data-quality.md)
 
 [財經資料來源：FinLab](https://finlab.finance/)

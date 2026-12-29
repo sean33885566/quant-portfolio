@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="420" viewBox="0 0 380 420" role="img" aria-labelledby="t d"><title id="t">大盤 β 與半導體比重</title><desc id="d">上圖為千萬元純多投組對加權含息指數的滾動 β，下圖比較純多持股與上市櫃市值加權股票池的半導體比重。</desc><rect width="380" height="420" rx="8" fill="#0D1117"/><g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang TC,Noto Sans TC,Microsoft JhengHei,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="5.000" y="23" text-anchor="start" fill="#F1F5F9" font-size="17" font-weight="700">大盤 β 與半導體比重</text>
+<text x="5.000" y="46" text-anchor="start" fill="#A8B8CA" font-size="12" font-weight="450">大盤 β 採近 126 個交易日估計，持股比重採月底值。</text>
+<text x="4.000" y="70" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="670">大盤 β</text>
+<text x="374.000" y="70" text-anchor="end" fill="#A8B8CA" font-size="12" font-weight="450">千萬元純多</text>
+<line x1="40.000" y1="195.000" x2="361.000" y2="195.000" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="199.0" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">0</text>
+<line x1="40.000" y1="161.400" x2="361.000" y2="161.400" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="165.39999999999998" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">0.3</text>
+<line x1="40.000" y1="127.800" x2="361.000" y2="127.800" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="131.8" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">0.6</text>
+<line x1="40.000" y1="94.200" x2="361.000" y2="94.200" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="98.2" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">0.9</text>
+<line x1="181.618" y1="83.000" x2="181.618" y2="195.000" stroke="#A8B8CA" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="40.0000,148.0652 49.4412,153.8893 58.8824,152.4187 68.3235,144.9364 77.7647,145.7552 87.2059,151.9432 96.6471,152.9834 106.0882,132.1689 115.5294,131.8519 124.9706,133.6074 134.4118,133.9954 143.8529,132.1253 153.2941,131.1018 162.7353,149.4139 172.1765,142.7748 181.6176,101.6625 191.0588,101.9288 200.5000,101.6449 209.9412,98.0660 219.3824,97.5546 228.8235,97.3614 238.2647,131.7941 247.7059,133.0357 257.1471,138.4914 266.5882,146.0747 276.0294,144.1526 285.4706,138.0343 294.9118,143.2328 304.3529,146.5923 313.7941,144.7082 323.2353,147.1385 332.6765,147.8407 342.1176,153.8619 351.5588,157.5752 361.0000,155.5352" fill="none" stroke="#6CB2FF" stroke-width="2.35" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="361.000" cy="155.535" r="3.7" fill="#6CB2FF" stroke="#0D1117" stroke-width="1"/>
+<text x="40.000" y="214" text-anchor="middle" fill="#A8B8CA" font-size="11.5" font-weight="450">2024/01</text>
+<text x="181.618" y="214" text-anchor="middle" fill="#A8B8CA" font-size="11.5" font-weight="450">2025/04</text>
+<text x="361.000" y="214" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">2026/11</text>
+<text x="4.000" y="247" text-anchor="start" fill="#F1F5F9" font-size="14" font-weight="670">半導體比重</text>
+<line x1="195.000" y1="242.000" x2="214.000" y2="242.000" stroke="#6CB2FF" stroke-width="2.3" stroke-dasharray="none"/>
+<text x="220.000" y="247" text-anchor="start" fill="#A8B8CA" font-size="12" font-weight="450">純多持股</text>
+<line x1="287.000" y1="242.000" x2="306.000" y2="242.000" stroke="#94A3B8" stroke-width="2.3" stroke-dasharray="5 3"/>
+<text x="312.000" y="247" text-anchor="start" fill="#A8B8CA" font-size="12" font-weight="450">市值加權</text>
+<line x1="40.000" y1="372.000" x2="361.000" y2="372.000" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="376.0" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">0%</text>
+<line x1="40.000" y1="336.444" x2="361.000" y2="336.444" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="340.44444444444446" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">20%</text>
+<line x1="40.000" y1="300.889" x2="361.000" y2="300.889" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="304.8888888888889" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">40%</text>
+<line x1="40.000" y1="265.333" x2="361.000" y2="265.333" stroke="#293544" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.000" y="269.3333333333333" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">60%</text>
+<line x1="181.618" y1="260.000" x2="181.618" y2="372.000" stroke="#A8B8CA" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="40.0000,301.9973 49.4412,300.0964 58.8824,298.4526 68.3235,299.3623 77.7647,298.7485 87.2059,294.7945 96.6471,295.9828 106.0882,295.2966 115.5294,295.3969 124.9706,293.0109 134.4118,293.9270 143.8529,290.5762 153.2941,288.6380 162.7353,292.1302 172.1765,293.8764 181.6176,292.9054 191.0588,292.9229 200.5000,289.9098 209.9412,288.0698 219.3824,290.2879 228.8235,287.0174 238.2647,282.9601 247.7059,283.2825 257.1471,281.0682 266.5882,276.0888 276.0294,274.9333 285.4706,277.5173 294.9118,275.1898 304.3529,272.9387 313.7941,273.2100 323.2353,271.4872 332.6765,275.5185 342.1176,273.1892 351.5588,275.0737 361.0000,272.3135" fill="none" stroke="#94A3B8" stroke-width="2.35" stroke-dasharray="6 4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="361.000" cy="272.313" r="3.7" fill="#94A3B8" stroke="#0D1117" stroke-width="1"/>
+<polyline points="40.0000,369.4363 49.4412,370.3613 58.8824,364.6821 68.3235,359.4436 77.7647,353.9984 87.2059,353.2216 96.6471,354.8247 106.0882,356.2627 115.5294,361.1759 124.9706,359.0296 134.4118,359.4085 143.8529,355.5707 153.2941,349.3727 162.7353,349.0756 172.1765,343.5593 181.6176,342.2279 191.0588,332.6964 200.5000,327.0515 209.9412,332.0559 219.3824,336.6597 228.8235,339.2512 238.2647,342.3256 247.7059,357.9434 257.1471,365.3534 266.5882,364.9933 276.0294,363.8359 285.4706,361.0313 294.9118,362.7872 304.3529,359.5035 313.7941,362.4183 323.2353,367.3461 332.6765,372.0000 342.1176,372.0000 351.5588,372.0000 361.0000,372.0000" fill="none" stroke="#6CB2FF" stroke-width="2.35" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="361.000" cy="372.000" r="3.7" fill="#6CB2FF" stroke="#0D1117" stroke-width="1"/>
+<text x="40.000" y="391" text-anchor="middle" fill="#A8B8CA" font-size="11.5" font-weight="450">2024/01</text>
+<text x="181.618" y="391" text-anchor="middle" fill="#A8B8CA" font-size="11.5" font-weight="450">2025/04</text>
+<text x="361.000" y="391" text-anchor="end" fill="#A8B8CA" font-size="11.5" font-weight="450">2026/11</text>
+</g></svg>

@@ -1,4 +1,4 @@
-[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · **市場** · [資料](financial-data-quality.md)
+[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [診斷](model-diagnostics.md) · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · **市場** · [資料](financial-data-quality.md)
 
 # 台股市場環境的機率預測
 
@@ -64,6 +64,6 @@
 
 ---
 
-[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · **市場** · [資料](financial-data-quality.md)
+[首頁](../README.md) · [選股](taiwan-equity-ml.md) · [診斷](model-diagnostics.md) · [投組](portfolio-construction.md) · [多空](portfolio-hedging.md) · [本金](portfolio-comparison.md) · **市場** · [資料](financial-data-quality.md)
 
 [財經資料來源：FinLab](https://finlab.finance/)
