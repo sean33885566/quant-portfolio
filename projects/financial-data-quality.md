@@ -60,6 +60,12 @@
 > [!NOTE]
 > 兩輪檢查分開統計。後一輪的 100 欄通過，無法推論首輪 19 欄差異已消除，或所有特徵在預測當下均可取得。
 
+## 歷史回測如何處理營收修訂
+
+在獨立的合成案例中，營收從 100 修訂為 120。供應商更新後，本機晚一小時才入庫。這段時間內，重建本機模型輸入仍應採用 **100**。我用自動化測試確認後續修訂不會改寫先前的查詢結果。
+
+[查看營收版本對照表、程式與測試 ↗](https://github.com/sean33885566/quant-ml-research/blob/review/synthetic-model-monitoring/docs/data_quality_audit.md)
+
 [回到選股模型與資料時點 →](taiwan-equity-ml.md)
 
 ---
